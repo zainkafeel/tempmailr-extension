@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "TempMailr - Temporary Email Inbox",
+  "version": "1.1.0",
+  "description": "Free temp mail in one click: get a disposable email, read your inbox in the popup or side panel, and fill forms fast.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "TempMailr",
+    "default_popup": "app.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "app.html"
+  },
+  "permissions": [
+    "sidePanel",
+    "contextMenus",
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://tempmailr.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+T"
+      },
+      "description": "Open TempMailr"
+    }
+  }
+}

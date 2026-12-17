@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>TempMailr</title>
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header><strong>TempMailr</strong><a href="https://tempmailr.com/" target="_blank" rel="noopener">tempmailr.com</a></header>
+<section id="addr-box">
+  <div class="row"><input id="addr" readonly aria-label="Your temporary email address"><button id="copy" title="Copy address">Copy</button></div>
+  <div class="row"><select id="domain" aria-label="Domain"></select><button id="new">New address</button><button id="refresh" title="Refresh inbox">Refresh</button></div>
+  <div id="status" role="status"></div>
+</section>
+<section id="list"><div class="empty">Loading…</div></section>
+<section id="view" hidden>
+  <button id="back">&larr; Inbox</button> <button id="del" class="danger">Delete</button>
+  <div id="meta"></div>
+  <iframe id="body" sandbox="" title="Message"></iframe>
+</section>
+<footer>Free temp mail · <a href="https://webtools.tempmailr.com/" target="_blank" rel="noopener">free tools</a> · <a href="https://blog.tempmailr.com/" target="_blank" rel="noopener">guides</a></footer>
+<script src="config.js"></script><script src="app.js"></script></body></html>
