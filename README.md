@@ -1,6 +1,6 @@
 # TempMailr – temporary email browser extension
 
-A small Chrome/Edge extension (Manifest V3) for [TempMailr](https://tempmailr.com), a free temporary (disposable) email service.
+A small Chrome/Edge extension (Manifest V3) for [TempMailr](https://tempmailr.com), a free [temp mail](https://tempmailr.com) service: get a [temporary email](https://tempmailr.com) address, read the inbox and keep spam out of your real mailbox.
 
 **Features**
 - Get a disposable email address in one click, pick a domain, copy it
@@ -16,7 +16,7 @@ A small Chrome/Edge extension (Manifest V3) for [TempMailr](https://tempmailr.co
 ![screenshot](screenshot.png)
 
 ## Links
-- Free temp mail: https://tempmailr.com
+- Free [temp mail](https://tempmailr.com) and [disposable email](https://tempmailr.com) inbox: https://tempmailr.com
 - Free online developer tools (user agent, HTTP headers, Open Graph checker): https://webtools.tempmailr.com
 - Guides on email privacy: https://blog.tempmailr.com
 
